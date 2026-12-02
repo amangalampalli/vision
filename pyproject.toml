@@ -1,0 +1,31 @@
+[project]
+name = "vision-search"
+version = "0.1.0"
+description = "Budgeted active visual search with lossless quadtree crops and UCT"
+readme = "README.md"
+authors = [
+    { name = "Aditya Mangalampalli", email = "aditya.mangalampalli@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pillow>=11.0",
+    "pydantic>=2.10,<3",
+    "requests>=2.32,<3",
+    "matplotlib>=3.9,<4",
+    "numpy>=2.1,<3",
+    "python-dotenv>=1.2,<2",
+]
+
+[project.scripts]
+vision-demo = "vision.demo:main"
+vision-benchmark = "vision.benchmark:main"
+vision-charts = "vision.charts:main"
+vision-replay = "vision.replay:main"
+vision-datasets = "vision.datasets:main"
+
+[tool.uv.build-backend]
+module-name = "vision"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

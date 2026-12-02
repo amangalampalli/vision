@@ -1,0 +1,31 @@
+{
+  "verified_date": "2026-12-01",
+  "currency": "USD",
+  "basis": "Standard base-rate API token estimate; not subscription charges. Codex excludes unobserved per-request long-context/service-tier premiums and tool fees. Ember tiers applied per attempt. Calibration and discarded runs excluded.",
+  "models": {
+    "muse-ember-1.0": {
+      "input_per_million": 0.1,
+      "cached_input_per_million": 0.004,
+      "output_per_million": 0.5,
+      "source": "https://dev.meta.ai/docs/pricing-rate-limits"
+    },
+    "gpt-6-luna": {
+      "input_per_million": 0.1,
+      "cached_input_per_million": 0.01,
+      "output_per_million": 0.5,
+      "source": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+    },
+    "gpt-6.1-terra": {
+      "input_per_million": 1,
+      "cached_input_per_million": 0.05,
+      "output_per_million": 5,
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+    },
+    "gpt-6.2-astra": {
+      "input_per_million": 8,
+      "cached_input_per_million": 0.4,
+      "output_per_million": 40,
+      "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+    }
+  }
+}

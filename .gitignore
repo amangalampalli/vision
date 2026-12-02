@@ -1,0 +1,25 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local credentials and environment overrides
+.env
+.env.*
+
+# Reproducible local reports and tool caches
+artifacts/
+.ruff_cache/
+.mypy_cache/
+.omx/state/
+.mypy_cache/
+.omx
+
+# macOS local Finder metadata
+.DS_Store

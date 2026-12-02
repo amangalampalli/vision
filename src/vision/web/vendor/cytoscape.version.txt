@@ -1,0 +1,3 @@
+Cytoscape.js 3.35.0
+Source: https://registry.npmjs.org/cytoscape/-/cytoscape-3.35.0.tgz
+Official documentation: https://js.cytoscape.org/

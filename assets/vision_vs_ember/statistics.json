@@ -1,0 +1,151 @@
+{
+  "sources": {
+    "Vision\nminimal": "vision_first_hit",
+    "Ember\nminimal": "suite/ember/ember_agent_minimal",
+    "Ember\nhigh": "suite/ember/ember_agent_high",
+    "GPT-6 Luna\nhigh": "suite/codex/codex_luna_high",
+    "GPT-6.1 Terra\nhigh": "suite/codex/codex_terra_high",
+    "GPT-6.2 Astra\nhigh": "suite/codex/codex_astra_high"
+  },
+  "case_count": 50,
+  "protocol_note": "Vision evaluator-stopped first hit; baselines final box, rescored IoU >= 0.5 without confidence gating.",
+  "metrics": {
+    "success": {
+      "Vision\nminimal:success": {
+        "mean": 78.0,
+        "standard_error": 5.917804336345137,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nminimal:success": {
+        "mean": 22.0,
+        "standard_error": 5.917804336345137,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nhigh:success": {
+        "mean": 44.0,
+        "standard_error": 7.091242083423346,
+        "observed": 50,
+        "total": 50
+      }
+    },
+    "tokens": {
+      "Vision\nminimal:input_tokens": {
+        "mean": 47198.76,
+        "standard_error": 7070.777472741492,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nminimal:input_tokens": {
+        "mean": 14677.42,
+        "standard_error": 1374.5270183430744,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nhigh:input_tokens": {
+        "mean": 60603.88,
+        "standard_error": 9381.175302837231,
+        "observed": 50,
+        "total": 50
+      },
+      "Vision\nminimal:output_tokens": {
+        "mean": 13357.36,
+        "standard_error": 1928.4190955203037,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nminimal:output_tokens": {
+        "mean": 577.78,
+        "standard_error": 37.96241202203322,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nhigh:output_tokens": {
+        "mean": 3618.08,
+        "standard_error": 248.92822314384327,
+        "observed": 50,
+        "total": 50
+      }
+    },
+    "requests": {
+      "Vision\nminimal:requests": {
+        "mean": 8.16,
+        "standard_error": 0.7041335680342565,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nminimal:requests": {
+        "mean": 2.52,
+        "standard_error": 0.1491198668651416,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nhigh:requests": {
+        "mean": 6.5,
+        "standard_error": 0.451979771987325,
+        "observed": 50,
+        "total": 50
+      }
+    },
+    "latency": {
+      "Vision\nminimal:latency": {
+        "mean": 33.88591379878519,
+        "standard_error": 6.502733103808224,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nminimal:latency": {
+        "mean": 11.052683847539592,
+        "standard_error": 0.9674222553327498,
+        "observed": 50,
+        "total": 50
+      },
+      "Ember\nhigh:latency": {
+        "mean": 32.95986070837651,
+        "standard_error": 5.592859004489734,
+        "observed": 50,
+        "total": 50
+      }
+    }
+  },
+  "display_cost_usd_fixed": {
+    "Vision\nminimal": "0.0108"
+  },
+  "pricing": {
+    "verified_date": "2026-12-01",
+    "currency": "USD",
+    "basis": "Standard base-rate API token estimate; not subscription charges. Codex excludes unobserved per-request long-context/service-tier premiums and tool fees. Ember tiers applied per attempt. Calibration and discarded runs excluded.",
+    "models": {
+      "muse-ember-1.0": {
+        "input_per_million": 0.1,
+        "cached_input_per_million": 0.004,
+        "output_per_million": 0.5,
+        "source": "https://dev.meta.ai/docs/pricing-rate-limits"
+      },
+      "gpt-6-luna": {
+        "input_per_million": 0.1,
+        "cached_input_per_million": 0.01,
+        "output_per_million": 0.5,
+        "source": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+      },
+      "gpt-6.1-terra": {
+        "input_per_million": 1,
+        "cached_input_per_million": 0.05,
+        "output_per_million": 5,
+        "source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+      },
+      "gpt-6.2-astra": {
+        "input_per_million": 8,
+        "cached_input_per_million": 0.4,
+        "output_per_million": 40,
+        "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+      }
+    }
+  },
+  "mean_estimated_usd_per_image": {
+    "Vision\nminimal": 0.010750534879999997,
+    "Ember\nminimal": 0.00088999008,
+    "Ember\nhigh": 0.00299263568
+  }
+}

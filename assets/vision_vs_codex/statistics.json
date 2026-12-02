@@ -1,0 +1,185 @@
+{
+  "sources": {
+    "Vision\nminimal": "vision_first_hit",
+    "Ember\nminimal": "suite/ember/ember_agent_minimal",
+    "Ember\nhigh": "suite/ember/ember_agent_high",
+    "GPT-6 Luna\nhigh": "suite/codex/codex_luna_high",
+    "GPT-6.1 Terra\nhigh": "suite/codex/codex_terra_high",
+    "GPT-6.2 Astra\nhigh": "suite/codex/codex_astra_high"
+  },
+  "case_count": 50,
+  "protocol_note": "Vision evaluator-stopped first hit; baselines final box, rescored IoU >= 0.5 without confidence gating.",
+  "metrics": {
+    "success": {
+      "Vision\nminimal:success": {
+        "mean": 78.0,
+        "standard_error": 5.917804336345137,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6 Luna\nhigh:success": {
+        "mean": 58.0,
+        "standard_error": 7.050835816716038,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.1 Terra\nhigh:success": {
+        "mean": 68.0,
+        "standard_error": 6.663945022680343,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.2 Astra\nhigh:success": {
+        "mean": 74.0,
+        "standard_error": 6.266203485560373,
+        "observed": 50,
+        "total": 50
+      }
+    },
+    "tokens": {
+      "Vision\nminimal:input_tokens": {
+        "mean": 47198.76,
+        "standard_error": 7070.777472741492,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6 Luna\nhigh:input_tokens": {
+        "mean": 105492.54,
+        "standard_error": 11318.399156663418,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.1 Terra\nhigh:input_tokens": {
+        "mean": 59227.36,
+        "standard_error": 5329.099303746538,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.2 Astra\nhigh:input_tokens": {
+        "mean": 61846.4,
+        "standard_error": 7668.246824564855,
+        "observed": 50,
+        "total": 50
+      },
+      "Vision\nminimal:output_tokens": {
+        "mean": 13357.36,
+        "standard_error": 1928.4190955203037,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6 Luna\nhigh:output_tokens": {
+        "mean": 1087.58,
+        "standard_error": 97.57110683904287,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.1 Terra\nhigh:output_tokens": {
+        "mean": 272.32,
+        "standard_error": 25.370808229224423,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.2 Astra\nhigh:output_tokens": {
+        "mean": 301.0,
+        "standard_error": 49.89226761079254,
+        "observed": 50,
+        "total": 50
+      }
+    },
+    "requests": {
+      "Vision\nminimal:api_attempts": {
+        "mean": 8.16,
+        "standard_error": 0.7041335680342565,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6 Luna\nhigh:tool_calls": {
+        "mean": 3.14,
+        "standard_error": 0.415033807327174,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.1 Terra\nhigh:tool_calls": {
+        "mean": 1.46,
+        "standard_error": 0.21985152689383583,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.2 Astra\nhigh:tool_calls": {
+        "mean": 1.02,
+        "standard_error": 0.22221519263258013,
+        "observed": 50,
+        "total": 50
+      }
+    },
+    "latency": {
+      "Vision\nminimal:latency": {
+        "mean": 33.88591379878519,
+        "standard_error": 6.502733103808224,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6 Luna\nhigh:latency": {
+        "mean": 34.416859987539354,
+        "standard_error": 2.8563935257166597,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.1 Terra\nhigh:latency": {
+        "mean": 17.76628808672016,
+        "standard_error": 1.3132865879220066,
+        "observed": 50,
+        "total": 50
+      },
+      "GPT-6.2 Astra\nhigh:latency": {
+        "mean": 109.90856795830013,
+        "standard_error": 26.07737842556429,
+        "observed": 50,
+        "total": 50
+      }
+    }
+  },
+  "display_cost_usd_fixed": {
+    "Vision\nminimal": "0.0108",
+    "GPT-6 Luna\nhigh": "0.013",
+    "GPT-6.1 Terra\nhigh": "0.0250",
+    "GPT-6.2 Astra\nhigh": "0.2494"
+  },
+  "pricing": {
+    "verified_date": "2026-12-01",
+    "currency": "USD",
+    "basis": "Standard base-rate API token estimate; not subscription charges. Codex excludes unobserved per-request long-context/service-tier premiums and tool fees. Ember tiers applied per attempt. Calibration and discarded runs excluded.",
+    "models": {
+      "muse-ember-1.0": {
+        "input_per_million": 0.1,
+        "cached_input_per_million": 0.004,
+        "output_per_million": 0.5,
+        "source": "https://dev.meta.ai/docs/pricing-rate-limits"
+      },
+      "gpt-6-luna": {
+        "input_per_million": 0.1,
+        "cached_input_per_million": 0.01,
+        "output_per_million": 0.5,
+        "source": "https://developers.openai.com/api/docs/models/gpt-6-luna"
+      },
+      "gpt-6.1-terra": {
+        "input_per_million": 1,
+        "cached_input_per_million": 0.05,
+        "output_per_million": 5,
+        "source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra"
+      },
+      "gpt-6.2-astra": {
+        "input_per_million": 8,
+        "cached_input_per_million": 0.4,
+        "output_per_million": 40,
+        "source": "https://developers.openai.com/api/docs/models/gpt-6.2-astra"
+      }
+    }
+  },
+  "mean_estimated_usd_per_image": {
+    "Vision\nminimal": 0.010750534879999997,
+    "GPT-6 Luna\nhigh": 0.0042531592,
+    "GPT-6.1 Terra\nhigh": 0.024950432000000005,
+    "GPT-6.2 Astra\nhigh": 0.24936940800000001
+  }
+}
